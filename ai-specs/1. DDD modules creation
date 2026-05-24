@@ -1,0 +1,15 @@
+Crea una estructura de módulos gardle con la siguente estructura, solo incluye spring web en el modulo alpha-api, lombok será una librería para todos los módulos:
+
+alpha/
+├── settings.gradle
+├── build.gradle (root)
+├── alpha-common/
+│   └── build.gradle
+├── alpha-domain/
+│   └── build.gradle
+├── alpha-application/
+│   └── build.gradle
+├── alpha-infrastructure/
+│   └── build.gradle
+└── alpha-api/
+    └── build.gradle
